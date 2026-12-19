@@ -1,4 +1,4 @@
-# Hlo, I'm Harshini! 👋
+# Hlo, this is Harshini! 👋
 
 🎓 First-Year CSE Student at IIIT Agartala. 💻 learned C Programming. 🌱 Exploring Computer Science and Artificial Intelligence. 📚 Interested in programming and open source contribution.
 ## Currently Focusing On
