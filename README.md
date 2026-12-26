@@ -1,6 +1,6 @@
 # Hlo, this is Harshini! 👋
 
-🎓 First-Year CSE Student at IIIT Agartala. 💻 learned C Programming. 🌱 Exploring Computer Science and Artificial Intelligence. 📚 Interested in programming and open source contribution.
+🎓 First-Year CSE Student at IIIT Agartala. 💻 Exploring Computer Science and Artificial Intelligence. 📚 Interested in programming and open source contribution.
 ## Currently Focusing On
 
 Strengthening programming fundamentals. Learning new technologies. Improving problem-solving skills
